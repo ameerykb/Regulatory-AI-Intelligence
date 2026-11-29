@@ -1,4 +1,4 @@
-﻿aiohappyeyeballs==2.7.1
+aiohappyeyeballs==2.7.1
 aiohttp==3.14.5
 aiohttp-retry==2.9.1
 aiosignal==1.4.0
@@ -76,7 +76,7 @@ ormsgpack==1.13.0
 overrides==7.7.0
 packaging==26.3
 pandas==3.0.6
-pillow==12.3.0
+pillow==13.0.0
 pluggy==1.7.0
 propcache==0.5.4
 protobuf==7.36.2
